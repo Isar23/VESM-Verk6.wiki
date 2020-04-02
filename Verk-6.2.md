@@ -3,7 +3,7 @@
 * ii. Hver er munurinn á batterí og rafþéttir (capacitor)?
 1. Batterí = rafmagn í formi efna, veitir orku í hringrásina.
 2. Rafþéttir = rafmagn í formi rafsviðs, dregur orku úr hringrásinni, geymir og sleppir síðan orkunni.
-* iii. Nefndu dæmi um i hvaða tilfellum eftirfarandi mótorgerðir væru notaðar:
+* iii. Nefndu dæmi um í hvaða tilfellum eftirfarandi mótorgerðir væru notaðar:
 1. Hefðbundinn DC mótor = í verkfærum, leikföngum og tækjum
 2. Skrefmótor = þeir skara fram úr í forritum sem krefjast nákvæmrar staðsetningar
 3. Stýrimótor = fyrir lyftur, stýri og gangandi vélmenni.
